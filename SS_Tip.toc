@@ -1,0 +1,35 @@
+## Interface: 120005
+## Title: |cffff0000SS|r Tip
+## Notes: Classic tooltip remaster with modern security and smart features.
+## Notes-koKR: 정통 스타일을 최신 보안 엔진으로 재해석한 고품격 툴팁 리마스터.
+## Author: SaseumNara
+## Version: 1.0.4beta
+## IconTexture: Interface\AddOns\SS_Tip\Media\icon.tga
+## SavedVariables: SS_TipDB
+
+# 1. 라이브러리 및 언어팩 (기초 공사)
+Locales\enUS.lua
+Locales\koKR.lua
+
+# 2. 도구함 (가장 먼저 읽혀야 함! 🚀)
+# 여기에 addonTable.func 정의가 들어있어서 무조건 1등이에요!
+Functions.lua
+
+# 3. 공장장 (팩토리 엔진 🏗️)
+# 도구함이 준비됐으니 이제 공장 엔진을 돌립니다.
+Core.lua
+
+# 4. 모듈 (가구 및 장식 🛋️)
+# 엔진이 돌아가고 있으니 이제 설계도를 던져줍니다.
+Modules\Unit.lua
+#Modules\Target.lua
+Modules\RaidIcon.lua
+Modules\Elite.lua
+Modules\Bar.lua
+#Modules\Item.lua
+#Modules\Spell.lua
+#Modules\Mount.lua
+Modules\Anchor.lua
+
+# 5. 설정창 (마무리 ⚙️)
+Config.lua
